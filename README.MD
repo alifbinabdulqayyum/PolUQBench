@@ -11,3 +11,20 @@ Create a conda environment and install [Lightning UQ Box](https://lightning-uq-b
 ```
 pip install lightning-uq-box
 ```
+
+# Process Dataset
+
+Run the following codes to get the PolyNC and PolyBERT embeddings.
+
+```
+python feature.py
+python feature_polybert.py
+```
+
+# Train UQ models
+
+Run the `train.sh` file. Update it to run the desired UQ model.
+
+```
+script="la_.py" # Change this accordingly
+```
